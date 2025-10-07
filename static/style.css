@@ -1,0 +1,80 @@
+/* General styling */
+body {
+    background:linear-gradient(to right, pink, rgb(231, 31, 231));
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header styling */
+h2, h3 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Form styling */
+form .mb-3 label {
+    font-weight: 500;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    border-radius: 4px;
+    border: 1px solid #126bc4;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button.btn {
+    width: 100%;
+}
+
+/* Dashboard table */
+.table {
+    background-color: #ffffff;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.table th {
+    background-color: #007bff;
+    color: #fff;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Action buttons */
+.btn-success,
+.btn-danger {
+    margin: 0 2px;
+}
+
+/* Flash messages */
+.alert {
+    margin-top: 20px;
+}
+
+/* Logout button */
+a.btn-secondary {
+    display: block;
+    margin-top: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
